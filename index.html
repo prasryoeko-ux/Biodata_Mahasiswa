@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Biodata Mahasiswa</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- MENU -->
+
+      <div class="menu">
+        <h2>MENU</h2>
+
+        <ul>
+          <li onclick="loadPage('pages/biodata.html')">Input Biodata</li>
+
+          <li onclick="loadPage('pages/pendaftaran.html')">Pendaftaran</li>
+        </ul>
+      </div>
+
+      <!-- KONTEN -->
+
+      <div class="content">
+        <iframe id="kontenFrame" src="pages/biodata.html"></iframe>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
